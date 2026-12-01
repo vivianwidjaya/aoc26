@@ -1,0 +1,4 @@
+# Ignore all input text files
+input.txt
+*.in
+inputs/
